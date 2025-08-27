@@ -1,0 +1,592 @@
+<!DOCTYPE html>
+<html lang="ko">
+
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>yun hyesoo</title>
+      <meta name="robots" content="All">
+    <meta name="Yeti" content="index, follow">
+    <meta name="Yeti" content="All">
+    <meta name="googlebot" content="All">
+    <meta name="googlebot" content="index, follow">
+    <meta name="daum" content="All">
+    <meta name="daum" content="index, follow">
+    <meta name="title" content="웹디자이너 - 윤혜수 포트폴리오">
+    <meta name="description" content="웹디자이너 윤혜수입니다. 포트폴리오 방문을 환영">
+    <meta name="keywords" content="웹디자이너, 웹퍼블리셔, 대구 디자이너">
+    <meta name="author" content="윤혜수">
+    <meta name="content-language" content="kr">
+
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="pooh">
+    <meta property="og:title" content="Yunhye_soo 포트폴리오">
+    <meta property="og:description" content="my portfoilo">
+    <meta property="og:image" content="image/표지-썸네일.jpg">
+    <meta property="og:image:width" content="400">
+    <meta property="og:image:height" content="300">
+
+  <!-- AOS -->
+  <link rel="stylesheet" href="https://unpkg.com/aos@2.3.4/dist/aos.css" />
+  <!-- 메인 CSS (캐시 회피용 쿼리) -->
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="responsive.css">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css" />
+  <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+
+</head>
+
+<body>
+  <!-- Intro Video (Overlay) -->
+  <div id="video-intro" class="video-intro" aria-hidden="true">
+    <video id="introVideo" class="video-intro__video" autoplay muted playsinline preload="auto">
+      <source src="intro23.mp4" type="video/mp4" />
+    </video>
+  </div>
+
+
+  <!-- 풀페이지 도트 내비 -->
+  <aside class="fp-dots" aria-label="Section navigation"></aside>
+
+
+
+  <header class="header header--top">
+    <div class="header__inner">
+      <a href="#intro" class="logo"><img src="image/로고움짤ㄹ.gif" alt="logo"></a>
+
+
+      <nav class="nav nav--mega">
+        <div class="nav__item"><a class="nav__link" href="#about">About</a></div>
+
+        <div class="nav__item has-sub">
+          <button class="nav__link" type="button">Publishing</button>
+          <div class="nav__menu">
+            <a class="nav__sublink" href="#web">Web</a>
+            <a class="nav__sublink" href="#clone">Clone</a>
+          </div>
+        </div>
+
+        <div class="nav__item"><a class="nav__link" href="#app">App</a></div>
+
+        <div class="nav__item has-sub">
+          <button class="nav__link" type="button">Design</button>
+          <div class="nav__menu">
+            <a class="nav__sublink" href="#cardnews">Card</a>
+            <a class="nav__sublink" href="#branding">Branding</a>
+            <a class="nav__sublink" href="#detail">Shopping</a>
+          </div>
+        </div>
+
+        <div class="nav__item has-sub">
+          <button class="nav__link" type="button">Graphic</button>
+          <div class="nav__menu">
+            <a class="nav__sublink" href="#posters">Web Posters</a>
+          </div>
+        </div>
+      </nav>
+    </div>
+  </header>
+
+  <!--Contact 버튼 -->
+  <a href="#contact" class="contact-fab" aria-label="Contact section">Contact</a>
+  <main id="fp" class="fp">
+    <!-- 1. Intro -->
+    <section id="intro" class="section hero fp-section fp-theme-dark">
+      <div class="container hero__inner compact">
+        <h2 class="portfolio-title">Melting</h2>
+        <a href="#about" class="btn btn--primary">START</a>
+      </div>
+
+      <div class="accent-badge">#WebDesigner</div>
+      <div class="accent-badge">#Craft Designer</div>
+      <div class="accent-badge">#UX/UI Designer</div>
+      <div class="accent-badge">#Publisher</div>
+      <video class="intro-bg" autoplay muted playsinline loop preload="auto">
+        <source src="인트로최최종.mp4" type="video/mp4" />
+      </video>
+
+      <div class="bubbles">
+        <img src="image/비눗방울.png" alt="비눗방울" class="bubble bubble1">
+        <img src="image/비눗방울.png" alt="비눗방울" class="bubble bubble2">
+        <img src="image/비눗방울.png" alt="비눗방울" class="bubble bubble3">
+
+
+      </div>
+    </section>
+
+    <!-- 2. About -->
+    <section id="about" class="section fp-section about">
+      <div class="container split compact about__grid">
+        <div class="split__col">
+          <figure class="about__photo-wrap">
+            <img src="image/증명사진.png" alt="Portrait" class="about__photo rounded shadow" />
+          </figure>
+        </div>
+
+
+        <div class="split__col v-center">
+          <h1 class="section-title">Make it clean,<br>make it human.</h1>
+          <p class="lead">
+            브랜드의 개성과 사용성을 동시에 잡는 웹/브랜딩 디자이너 윤혜수입니다.
+          </p>
+
+          <h3 class="skills-label">Skils</h3>
+          <ul class="tool-icons">
+            <li><img src="image/HTML.png" alt="HTML"></li>
+            <li><img src="image/CSS.png" alt="CSS"></li>
+            <li><img src="image/JS.png" alt="JavaScript"></li>
+            <li><img src="image/피그마아이콘.png" alt="Figma"></li>
+            <li><img src="image/라이노.png" alt="Figma"></li>
+            <li><img src="image/일러스트아이콘.png" alt="Illustrator"></li>
+            <li><img src="image/포토샵아이콘.png" alt="Photoshop"></li>
+            <li><img src="image/비주얼스튜디오.png" alt="비주얼스튜디오"></li>
+            <li><img src="image/ppt.png" alt="GitHub"></li>
+            <li><img src="image/워드.png" alt="GitHub"></li>
+            <li><img src="image/엑셀아이콘.png" alt="GitHub"></li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+
+    <!-- 3. Web Design -->
+    <section id="web" class="section fp-section">
+      <div class="web-wrap">
+        <div class="web-container">
+          <h2 class="web-title">Web Design</h2>
+
+          <div class="wgrid">
+            <!-- 1 -->
+            <article class="witem">
+              <div class="wcard-box">
+                <!-- 빨간 영역: 이미지 링크 -->
+                <a class="wthumb" href="#" rel="noopener"
+                  aria-label="Tous Les Jours 사이트 새 창으로 열기">
+                  <img src="image/TousLesJours.png" alt="Tous Les Jours">
+                </a>
+                <!-- 노란 영역 내부의 라벨 -->
+                <div class="wlabel" aria-hidden="true">REDESIGN SITE</div>
+              </div>
+              <!-- 버튼 라인(한 줄) -->
+              <div class="wmeta">
+                <div class="wbads">
+                  <a class="wbadge wbadge--green" href="https://www.tlj.co.kr/index.asp" target="_blank"
+                    rel="noopener">원본사이트</a>
+                  <a class="wbadge wbadge--green" href="https://noteyune-prog.github.io/TOUSLES/" target="_blank" rel="noopener">리디자인</a>
+                  <span class="wbadge wbadge--decor" role="presentation">개인</span> <!-- 장식용, 비클릭 -->
+                  <a class="wbadge wbadge--plain" href="" target="_blank" rel="noopener">기여도:
+                    <b>100%</b></a>
+                </div>
+              </div>
+            </article>
+
+            <!-- 2 -->
+            <article class="witem">
+              <div class="wcard-box">
+                <a class="wthumb" href="/클릭커스.pdf" target="_blank" rel="noopener"
+                  aria-label="Clickers 사이트 새 창으로 열기">
+                  <img src="image/clickers.png" alt="Clickers">
+                </a>
+                <div class="wlabel" aria-hidden="true">CREATE SITE</div>
+              </div>
+
+              <div class="wmeta">
+                <div class="wbads">
+                  <a class="wbadge wbadge--green" href="https://noteyune-prog.github.io/CLICK/" target="_blank"
+                    rel="noopener">창작디자인</a>
+                  <span class="wbadge wbadge--decor" role="presentation">팀</span>
+                  <a class="wbadge wbadge--plain" href="process/clickers.html" target="_blank" rel="noopener">기여도:
+                    <b>45%</b></a>
+                </div>
+              </div>
+            </article>
+
+            <!-- 3 -->
+            <article class="witem">
+              <div class="wcard-box">
+                <a class="wthumb" href="DIFF.pdf" target="_blank" rel="noopener"
+                  aria-label="DIFF 사이트 새 창으로 열기">
+                  <img src="image/Diff.png" alt="DIFF">
+                </a>
+                <div class="wlabel" aria-hidden="true">REDESIGN SITE</div>
+              </div>
+
+              <div class="wmeta">
+                <div class="wbads">
+                  <a class="wbadge wbadge--green" href="https://diff.kr/" target="_blank"
+                    rel="noopener">원본사이트</a>
+                  <a class="wbadge wbadge--green" href="https://noteyune-prog.github.io/DIFF/" target="_blank" rel="noopener">리디자인</a>
+                  <span class="wbadge wbadge--decor" role="presentation">팀</span>
+                  <a class="wbadge wbadge--plain" href="process/diff.html" target="_blank" rel="noopener">기여도:
+                    <b>70%</b></a>
+                </div>
+              </div>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    
+    <!-- 4. app design -->
+    <!-- ================= APP 1 ================= -->
+    <section id="app" class="section fp-section app app--one">
+      <div class="nav__item"><a class="nav__link" href="#app-1"></a>
+        <div class="app3 app3--text-left">
+          <figure class="app3__item is-copy will-reveal">
+            <h2 class="web-title app-heading">App Design</h2>
+            <h2 class="app-title">Hooljeok</h2>
+            <p class="app--one-p">
+              국내 여행자들을 위한 리뷰앱
+              <a href="/훌쩍.pdf" target="_blank">프로세스</a>
+            </p>
+            <div class="app-card">
+              <p>
+                훌쩍(Hooljeok)은 훌쩍은 20~40대가 국내 여행을 간편히 기록하고 감성적으로 공유하는 리뷰 플랫폼입니다.
+              </p>
+            </div>
+          </figure>
+          <figure class="app3__item is-media will-reveal">
+            <a class="app3__link" href="https://www.figma.com/proto/BtU6b7T11RbNlAoow9R72e/3%EC%B0%A8-%ED%98%91%EC%97%85-%ED%8C%80%ED%94%8C-%EC%95%B1-%EB%94%94%EC%9E%90%EC%9D%B8?node-id=77-5&t=UxbZh7rwASD4zDFc-0&scaling=scale-down&content-scaling=fixed&page-id=0%3A1&starting-point-node-id=77%3A5&show-proto-sidebar=1" target="_blank" rel="noopener">
+              <img src="image/hooljeock.png" alt="앱 프로젝트 1 목업">
+            </a>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+
+    <!-- ================= APP 2 ================= -->
+    <section id="app-2" class="section app app--two fp-section">
+      <div class="app3 app3--text-right">
+        <figure class="app3__item is-media will-reveal">
+  <a class="app3__link" href="https://www.figma.com/proto/bFvLQBgHHA8YZiNfbsNkD1/%EA%B0%9C%EC%9D%B8-%EC%9E%91%EC%97%85_%ED%81%B4%EB%9D%BC%EC%9D%B4%EC%96%B8%ED%8A%B8-%EC%9A%94%EA%B5%AC%EC%82%AC%ED%95%AD---%EC%95%B1-%EB%94%94%EC%9E%90%EC%9D%B8?node-id=19-2&t=UxbZh7rwASD4zDFc-0&scaling=scale-down&content-scaling=fixed&page-id=0%3A1&starting-point-node-id=19%3A2" target="_blank" rel="noopener">
+    <img src="image/scoop.png" alt="앱 프로젝트 1 목업">
+  </a>
+</figure>
+
+        <figure class="app3__item is-copy will-reveal">
+          <h2 class="web-title app-heading2">App Design</h2>
+          <h2 class="app-title">ScooP</h2>
+          <p class="app--two-p">
+            대학생들을 위한 식사앱
+            <a href="/스쿱.pdf" target="_blank">프로세스</a>
+          </p>
+
+          <div class="app-card">
+            <p>
+              스쿱(Scoop)은 대학생들의 관련 혜택과 식사 및<br>카페에 관한 소식을 알려주는 서비스 플랫폼 입니다.
+            </p>
+          </div>
+        </figure>
+      </div>
+    </section>
+
+    <!-- 5. Clone Coding -->
+    <section id="clone" class="section fp-section fp-theme-stripe">
+      <div class="container compact">
+        <h2 class="web-title">Clone Coding</h2>
+        <div class="cgrid">
+          <!-- 카드 1 -->
+          <div class="citem">
+            <a class="ccard" href="https://noteyune-prog.github.io/RE_WE/" target="_blank" rel="noopener" aria-label="클론 프로젝트 1 새 창으로 열기">
+              <img src="image/위즈덤하우스.png" alt="클론 프로젝트 1" />
+              <div class="ccard__overlay"><span>Visit →</span></div>
+            </a>
+            <a class="clone1__link" href="https://www.wisdomhouse.co.kr/" target="_blank" rel="noopener">원본사이트</a>
+          </div>
+
+          <!-- 카드 2 -->
+          <div class="citem">
+            <a class="ccard" href="https://noteyune-prog.github.io/RE_CU/" target="_blank" rel="noopener"
+              aria-label="클론 프로젝트 2 새 창으로 열기">
+              <img src="image/CU.png" alt="클론 프로젝트 2" />
+              <div class="ccard__overlay"><span>Visit →</span></div>
+            </a>
+            <a class="clone2__link" href="https://cu.bgfretail.com/" target="_blank" rel="noopener">원본사이트</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+
+    <!-- 6. Detail page (2개) -->
+    <section id="detail" class="section fp-section fp-theme-dark">
+      <div class="web-container">
+        <h2 class="web-title">Online Shopping Mall</h2>
+
+        <div class="wgrid">
+          <!-- 카드 1 -->
+          <div class="witem">
+            <a class="wcard" href="/GIF 상세페이지.pdf" target="_blank" rel="noopener">
+              <img src="image/detail_page_1-1.png" alt="온라인 쇼핑몰 1">
+              <div class="wcard__overlay">Visit →</div>
+            </a>
+            <div class="wmeta">
+              <p class="wlink">GIF 상세페이지</a>
+            </div>
+          </div>
+
+          <!-- 카드 2 -->
+          <div class="witem">
+            <a class="wcard" href="https://yune001.cafe24.com/" target="_blank" rel="noopener">
+              <img src="image/detail_page_2-1.png" alt="온라인 쇼핑몰 2">
+              <div class="wcard__overlay">Visit →</div>
+            </a>
+            <div class="wmeta">
+              <p class="wlink">카페24 쇼핑몰</a>
+            </div>
+          </div>
+
+          <!-- 카드 3 -->
+          <div class="witem">
+            <a class="wcard" href="/상세페이지(스니커즈)_개인_완료_윤혜수 .pdf" target="_blank" rel="noopener">
+              <img src="image/detail_page_3-1.png" alt="온라인 쇼핑몰 3">
+              <div class="wcard__overlay">Visit →</div>
+            </a>
+            <div class="wmeta">
+              <p class="wlink">상세페이지</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+
+    <!-- 7.Branding -->
+    <section id="branding" class="section fp-section">
+      <div class="branding-wrap">
+        <h2 class="web-title">Branding</h2>
+        <p class="branding-subtitle">1인 부스형 카페 ‘SWIM’</p>
+
+        <div class="swiper branding-swiper">
+          <div class="swiper-wrapper">
+            <div class="swiper-slide"><img src="image/branding_1.jpg" alt="Branding 1"></div>
+            <div class="swiper-slide"><img src="image/branding_3.jpg" alt="Branding 2"></div>
+            <div class="swiper-slide"><img src="image/branding_4.png" alt="Branding 3"></div>
+            <div class="swiper-slide"><img src="image/branding_5.png" alt="Branding 4"></div>
+          </div>
+
+          <div class="branding-button-next"></div>
+          <div class="branding-button-prev"></div>
+          <div class="branding-pagination"></div>
+        </div>
+
+        <a href="/쉼.pdf" target="_blank" class="branding-btn">프로젝트 보기</a>
+      </div>
+    </section>
+
+
+
+    <!-- 8. Card News -->
+    <section id="cardnews" class="section fp-section">
+      <h2 class="web-title">SNS Card</h2>
+      <div class="swiper cardNewsSwiper">
+        <div class="swiper-wrapper">
+          <div class="swiper-slide"><img src="image/cardnews_1.jpg" alt="1"></div>
+          <div class="swiper-slide"><img src="image/cardnews_2.jpg" alt="2"></div>
+          <div class="swiper-slide"><img src="image/cardnews_3.jpg" alt="3"></div>
+          <div class="swiper-slide"><img src="image/cardnews_4.jpg" alt="4"></div>
+
+
+        </div>
+        <div class="swiper-pagination cardnews-pagination"></div>
+      </div>
+    </section>
+
+
+    <!-- =================9. Posters (Slider) ================= -->
+    <section id="posters" class="section fp-section posters">
+      <!-- Swiper -->
+      <div class="swiper mySwiper">
+        <h2 class="web-title">Web Poster</h2>
+        <div class="swiper-wrapper">
+          <div class="swiper-slide">
+            <img src="image/poster_1.jpg" />
+          </div>
+          <div class="swiper-slide">
+            <img src="image/poster_2.jpg" />
+          </div>
+          <div class="swiper-slide">
+            <img src="image/poster_3.jpg" />
+          </div>
+          <div class="swiper-slide">
+            <img src="image/poster_4.jpg" />
+          </div>
+          <div class="swiper-slide">
+            <img src="image/poster_5.jpg" />
+          </div>
+          <div class="swiper-slide">
+            <img src="image/poster_6.jpg" />
+          </div>
+          <div class="swiper-slide">
+            <img src="image/poster_1.jpg" />
+          </div>
+          <div class="swiper-slide">
+            <img src="image/poster_2.jpg" />
+          </div>
+          <div class="swiper-slide">
+            <img src="image/poster_3.jpg" />
+          </div>
+          <div class="swiper-slide">
+            <img src="image/poster_4.jpg" />
+          </div>
+          <div class="swiper-slide">
+            <img src="image/poster_5.jpg" />
+          </div>
+          <div class="swiper-slide">
+            <img src="image/poster_6.jpg" />
+          </div>
+        </div>
+        <div class="swiper-pagination"></div>
+      </div>
+    </section>
+
+
+    <!-- 10. Contact -->
+    <section id="contact" class="section fp-section contact-section">
+      <div class="contact-container">
+        <!-- 왼쪽 폼 -->
+        <div class="contact-form">
+          <h2>Contact</h2>
+          <label for="email">e-mail <span class="required">*</span></label>
+          <input type="email" id="email" placeholder="your@email.com" required>
+          <button type="submit" class="send-btn">send</button>
+        </div>
+
+        <!-- 오른쪽 정보 -->
+        <div class="contact-info">
+          <h2>New source</h2>
+          <p><strong>E-mail :</strong> fightry@naver.com</p>
+          <p><strong>Phone :</strong> 010 - 6244 - 3523</p>
+          <p><strong>Adress :</strong> Seoul, Korea</p>
+        </div>
+      </div>
+    </section>
+
+    <div id="cursor-dot"></div>
+    <div id="cursor-ring"></div>
+
+  </main>
+
+  <!-- CSS-only Lightbox -->
+  <div id="lb-web1" class="lightbox"><a class="lightbox__back" href="#web"></a><img
+      src="https://picsum.photos/1600/1000?random=2" alt=""></div>
+  <div id="lb-web2" class="lightbox"><a class="lightbox__back" href="#web"></a><img
+      src="https://picsum.photos/1600/1000?random=3" alt=""></div>
+  <div id="lb-web3" class="lightbox"><a class="lightbox__back" href="#web"></a><img
+      src="https://picsum.photos/1600/1000?random=4" alt=""></div>
+  <div id="lb-p1" class="lightbox"><a class="lightbox__back" href="#posters"></a><img
+      src="https://picsum.photos/1200/1600?random=18" alt=""></div>
+  <div id="lb-p2" class="lightbox"><a class="lightbox__back" href="#posters"></a><img
+      src="https://picsum.photos/1200/1600?random=19" alt=""></div>
+  <div id="lb-p3" class="lightbox"><a class="lightbox__back" href="#posters"></a><img
+      src="https://picsum.photos/1200/1600?random=20" alt=""></div>
+  <div id="lb-p4" class="lightbox"><a class="lightbox__back" href="#posters"></a><img
+      src="https://picsum.photos/1200/1600?random=21" alt=""></div>
+  <div id="lb-p5" class="lightbox"><a class="lightbox__back" href="#posters"></a><img
+      src="https://picsum.photos/1200/1600?random=22" alt=""></div>
+
+  <!-- AOS → 스크립트 -->
+  <script src="https://unpkg.com/aos@2.3.4/dist/aos.js"></script>
+  <script src="js/index.js"></script>
+</body>
+
+<script>
+  // 웹 포스터 부분
+  var swiper = new Swiper(".mySwiper", {
+    effect: "coverflow",
+    grabCursor: true,
+    centeredSlides: true,
+    slidesPerView: "auto",
+    loop: true,
+    autoplay: {
+      delay: 1500,
+      disableOnInteraction: false,
+    },
+    coverflowEffect: {
+      rotate: 50,
+      stretch: 0,
+      depth: 100,
+      modifier: 1,
+      slideShadows: true,
+    },
+    pagination: {
+      el: ".swiper-pagination",
+      clickable: true,
+    },
+  });
+
+  // ㅋㅏ드뉴스 부분
+  const cardNews = new Swiper('.cardNewsSwiper', {
+    slidesPerView: 'auto',
+    spaceBetween: 24,
+    freeMode: true,
+    grabCursor: true,
+    allowTouchMove: true,
+    mousewheel: { forceToAxis: true },
+    keyboard: { enabled: true },
+    breakpoints: {
+      768: { spaceBetween: 28 },
+      1200: { spaceBetween: 36 }
+    }
+  });
+  // 브랜딩 부분
+  const brandingSwiper = new Swiper('.branding-swiper', {
+    effect: 'fade',
+    fadeEffect: { crossFade: true },
+    speed: 700,
+    loop: true,
+    autoplay: {
+      delay: 1500,
+      disableOnInteraction: false
+    },
+    navigation: {
+      nextEl: '.branding-button-next',
+      prevEl: '.branding-button-prev'
+    },
+    pagination: {
+      el: '.branding-pagination',
+      clickable: true
+    }
+  });
+  (() => {
+    const dot = document.getElementById('cursor-dot');
+    const ring = document.getElementById('cursor-ring');
+
+
+    let mx = window.innerWidth / 2, my = window.innerHeight / 2;
+    let rx = mx, ry = my;
+
+    const lerp = (a, b, n) => (1 - n) * a + n * b;
+
+    window.addEventListener('pointermove', e => {
+      mx = e.clientX; my = e.clientY;
+      dot.style.transform = `translate(${mx}px, ${my}px)`;
+    }, { passive: true });
+
+    const tick = () => {
+      rx = lerp(rx, mx, 0.18);
+      ry = lerp(ry, my, 0.18);
+      ring.style.transform = `translate(${rx}px, ${ry}px)`;
+      requestAnimationFrame(tick);
+    };
+    tick();
+    const activate = () => { ring.style.width = '44px'; ring.style.height = '44px'; ring.style.borderColor = '#2f6e5f'; };
+    const deactivate = () => { ring.style.width = '28px'; ring.style.height = '28px'; ring.style.borderColor = 'rgba(22,201,114,.8)'; };
+    document.addEventListener('mouseover', e => e.target.closest('.hoverable') && activate(), true);
+    document.addEventListener('mouseout', e => e.target.closest('.hoverable') && deactivate(), true);
+
+    window.addEventListener('pointerdown', () => {
+      ring.style.transform += ' scale(.88)';
+    });
+    window.addEventListener('pointerup', () => {
+      ring.style.transform = `translate(${rx}px, ${ry}px)`;
+    });
+    if (window.matchMedia('(pointer:coarse)').matches) {
+      dot.style.display = ring.style.display = 'none';
+    }
+  })();
+</script>
+
+</html>

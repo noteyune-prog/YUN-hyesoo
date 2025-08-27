@@ -1,0 +1,1306 @@
+    @media (max-width:1756px) {
+        .bubble1 {
+            position: absolute;
+            bottom: 10%;
+            left: 25%;
+            width: 260px;
+            height: auto;
+            opacity: 0.4;
+            z-index: -1;
+        }
+
+        #cardnews .web-title {
+            position: static;
+            text-align: center;
+            font-size: 48px;
+            line-height: 1.15;
+            letter-spacing: .01em;
+            margin: 0 0 18px;
+            margin-top: 5px;
+        }
+    }
+
+    @media (min-width: 1620px) {
+        #about .container {
+            width: min(1400px, calc(100% - 120px));
+        }
+
+        #about .about__photo {
+            max-width: 600px;
+            margin-top: 5%;
+            margin-left: -10%;
+        }
+
+        #about .section-title {
+            font-size: clamp(48px, 3.8vw, 68px);
+        }
+
+        #about .lead {
+            font-size: clamp(21px, 1vw, 23px);
+            line-height: 1.7;
+        }
+
+
+        #about .tool-icons img {
+            width: 120px;
+            height: 40px;
+        }
+    }
+
+
+    @media (max-width:1434px) {
+        .bubble1 {
+            position: absolute;
+            bottom: 10%;
+            left: 25%;
+            width: 240px;
+            height: auto;
+            opacity: 0.4;
+            z-index: -1;
+        }
+
+        #cardnews .cardNewsSwiper {
+            width: min(1400px, 92%);
+            margin: 0 auto;
+            overflow: hidden;
+        }
+    }
+
+
+    @media (max-width:1286px) {
+        .app-heading {
+            margin: clamp(24px, 4vh, 48px) 0 1.2rem !important;
+        }
+    }
+
+    @media (max-width: 1200px) {
+        #about .about__grid {
+            display: grid;
+            grid-template-columns: 1fr;
+            gap: 24px;
+            justify-items: center;
+        }
+
+        #about .about__photo-wrap {
+            order: 0;
+            width: 100%;
+            display: grid;
+            place-items: center;
+        }
+
+        #about .about__photo {
+            max-width: 460px;
+            width: min(86%, 360px);
+            height: auto;
+            margin: 0 auto;
+            transform: none;
+            box-shadow: var(--shadow);
+        }
+
+        #about .section-title {
+            order: 1;
+            margin: 8px auto 10px;
+            text-align: center;
+            margin-top: -2%;
+            font-size: clamp(38px, 5.2vw, 45px);
+        }
+
+        #about .section-title::after {
+            display: none !important;
+            content: none !important;
+        }
+
+        #about .lead {
+            order: 2;
+            width: min(560px, 70%);
+            margin: 6px auto 14px;
+            text-align: center;
+            line-height: 1.6;
+            font-size: clamp(14px, 1.6vw, 25px);
+        }
+
+
+        #about .skills-label,
+        #about .skills-label::after {
+            display: none !important;
+        }
+
+        /* 아이콘 영역 */
+        #about .tool-icons {
+            order: 3;
+            display: grid;
+            grid-template-columns: repeat(6, 1fr);
+            grid-auto-rows: auto;
+            gap: 18px;
+            justify-items: center;
+            width: 100%;
+            padding: 8px 0;
+            margin: 0 auto 8px;
+            list-style: none;
+        }
+
+        #about .tool-icons li {
+            display: block;
+        }
+
+
+        #about .tool-icons img {
+            width: clamp(35px, 8vw, 40px);
+            height: auto;
+            object-fit: contain;
+            filter: drop-shadow(0 2px 6px rgba(0, 0, 0, .08));
+            transition: transform .15s ease;
+        }
+
+        #about .tool-icons img:hover {
+            transform: scale(1.06);
+        }
+
+    }
+
+    @media (max-width: 1200px) {
+        .contact-form {
+            margin-left: 0;
+        }
+
+        .contact-info {
+            margin-left: 0;
+            margin-top: 50%;
+            flex: 1;
+            max-width: 500px;
+
+        }
+    }
+
+
+    @media (max-width: 1200px) {
+        #detail .wgrid {
+            grid-template-columns: repeat(2, 1fr);
+        }
+
+        #detail .wcard {
+            aspect-ratio: 4 / 4;
+            max-height: 320px;
+            margin-top: 0;
+        }
+
+        #detail .web-title {
+            display: none !important;
+        }
+
+        #detail .web-title::after {
+            display: none !important;
+            content: none !important;
+        }
+    }
+
+    @media (max-width:1166px) {
+        .bubble1 {
+            position: absolute;
+            bottom: 10%;
+            left: 17%;
+            width: 240px;
+            height: auto;
+            opacity: 0.4;
+            z-index: -1;
+        }
+
+        #detail .wcard {
+            aspect-ratio: 4 / 4;
+            max-height: 320px;
+            margin-top: 0;
+        }
+
+        #cardnews .cardNewsSwiper {
+            width: min(1400px, 92%);
+            margin: 0 auto;
+            margin-top: 5%;
+            overflow: hidden;
+        }
+    }
+
+
+    @media (max-width:1024px) {
+        .container {
+            width: min(1000px, calc(100% - 28px));
+        }
+
+        .grid-5 {
+            grid-template-columns: repeat(3, 1fr);
+        }
+
+        .split {
+            grid-template-columns: 1fr;
+        }
+
+        .tall {
+            height: 66vh;
+        }
+
+        .masonry {
+            column-count: 3;
+        }
+
+        .wgrid {
+            grid-template-columns: repeat(2, 1fr);
+        }
+
+        .app3__item.is-media {
+            transform: none;
+        }
+
+        #web .web-title {
+            color: #fff;
+        }
+
+        #web .web-title::after {
+            display: none;
+        }
+
+        :root {
+            --vh: 1vh;
+        }
+
+        @supports (height: 1dvh) {
+            :root {
+                --vh: 1dvh;
+            }
+        }
+
+        .app-title {
+            text-align: left !important;
+            margin-inline: clamp(16px, 4vw, 32px) auto !important;
+
+            transform: none !important;
+            max-width: min(640px, 80vw);
+        }
+
+        .app.app--one .app-card {
+            width: min(420px, 60vw) !important;
+            padding: clamp(12px, 2vw, 18px) !important;
+            margin: 10px auto 0;
+            margin-left: clamp(16px, 4vw, 32px);
+            margin-right: auto;
+        }
+
+        .app--one::before {
+            content: none !important;
+            display: none !important;
+        }
+
+        .app--two::before {
+            content: none !important;
+            display: none !important;
+        }
+
+        .app3__item.is-copy>p.app--one-p {
+            max-width: min(520px, 60vw) !important;
+            margin-left: clamp(16px, 4vw, 32px) !important;
+            margin-right: auto !important;
+            font-size: clamp(14px, 1.8vw, 18px);
+            line-height: 1.6;
+        }
+
+        #clone.section {
+            padding: 36px 0 40px;
+        }
+
+        #clone .section-title {
+            font-size: clamp(22px, 3.4vw, 28px);
+            margin: 0 0 12px;
+        }
+
+        #clone .section-title::after {
+            display: none;
+            content: none;
+        }
+
+        #clone .cgrid {
+            gap: 14px;
+        }
+
+        #clone .ccard {
+            aspect-ratio: 3 / 3;
+        }
+
+        #clone .origin-btn,
+        #clone .wbadge {
+            transform: scale(.95);
+        }
+
+        #clone img {
+            max-width: 100%;
+            height: AUTO;
+            padding-top: 20px;
+        }
+
+        #clone .btn {
+            transform: scale(0.9);
+            font-size: 0.9rem;
+        }
+
+        @media (max-width: 1024px) {
+            #cardnews .cardNewsSwiper .swiper-wrapper .swiper-slide {
+                width: clamp(540px, 55vw, 620px) !important;
+            }
+        }
+    }
+
+
+    @media (max-width:640px) {
+
+        #clone.section {
+            padding: 28px 0 34px;
+        }
+
+        #clone .section-title {
+            font-size: clamp(18px, 4.5vw, 22px);
+            margin: 0 0 8px;
+            line-height: 1.1;
+        }
+
+        #clone .cgrid {
+            display: grid;
+            grid-template-columns: repeat(2, minmax(0, 1fr));
+            gap: 10px 12px;
+            align-items: start;
+        }
+
+        #clone .ccard {
+            aspect-ratio: 1 / 1;
+            border-radius: 12px;
+            overflow: hidden;
+        }
+
+        #clone .ccard img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            display: block;
+        }
+
+        #clone .origin-btn,
+        #clone .wbadge {
+            font-size: 12px;
+            padding: 6px 10px;
+            margin: 6px auto 0;
+            display: inline-block;
+        }
+
+        #clone .section__footer {
+            margin-top: 8px;
+        }
+    }
+
+    @media (max-width:480px) {
+        #clone .ccard {
+            aspect-ratio: 5 / 6;
+        }
+
+        #clone .cgrid {
+            gap: 8px 10px;
+        }
+
+        #clone .origin-btn {
+            transform: scale(.92);
+        }
+    }
+
+    @media (max-width:900px) {
+        .app-heading,
+        .app-heading::after {
+            display: none !important;
+        }
+
+        .app-title {
+            padding-top: 7%;
+            text-align: center !important;
+            margin: 0 -7px 5px !important;
+            transform: none !important;
+        }
+
+        .app-heading2,
+        .app3__item.is-subtitle,
+        .app3__eyebrow {
+            text-align: center !important;
+            margin: 0 auto 5px !important;
+            display: block;
+        }
+
+        .app-title+.app-heading2,
+        .app-title+.app3__item.is-subtitle,
+        .app-title+.app3__eyebrow,
+        .app-title+p {
+            margin-top: 40px !important;
+        }
+
+        .app.app--one .app-card {
+            width: min(85%, 620px) !important;
+            margin: 15px auto 0 !important;
+            padding: clamp(12px, 2vw, 18px) !important;
+        }
+
+        .app3 {
+            grid-template-columns: 1fr !important;
+            justify-items: center !important;
+            align-items: center !important;
+            gap: clamp(20px, 3vw, 50px) !important;
+        }
+
+        .citem {
+            width: 60%;
+            max-width: 400px;
+            margin: 0 auto;
+            margin-top: -5%;
+            padding-top: 2%;
+        }
+
+        #clone .clone1__link,
+        .clone2__link {
+            display: inline-block;
+            padding: 8px 25px;
+            border-radius: 999px;
+            background: hsl(200, 100%, 66%);
+            color: #f2f2f2;
+            font-size: 18px;
+            font-weight: 500;
+            text-decoration: none;
+            box-shadow: var(--shadow);
+            font-family: 'Pretendard-Regular';
+        }
+    }
+
+
+    @media (max-width: 1000px) {
+        .header__inner>a>img {
+            width: 150px;
+            height: auto;
+        }
+    }
+
+
+    @media (max-width: 900px) {
+        .app3 {
+            grid-template-areas:
+                "left"
+                "copy"
+                "right";
+            grid-template-columns: 1fr;
+            gap: 20px;
+        }
+
+        .app3__copy {
+            justify-self: center;
+            text-align: center;
+        }
+
+        .app3 {
+            grid-template-columns: 1fr;
+            grid-template-areas: "media" "copy";
+            text-align: center;
+        }
+
+        .app3--text-left {
+            grid-template-areas: "copy" "media";
+        }
+
+
+        #detail::before {
+            background-attachment: fixed;
+        }
+
+        .branding__frame {
+            grid-template-columns: 1fr 1fr;
+            grid-template-rows: auto auto auto;
+        }
+
+        .branding__center {
+            grid-column: 1 / -1;
+            grid-row: 1;
+        }
+
+        .bcard.tl {
+            grid-column: 1;
+            grid-row: 2;
+        }
+
+        .bcard.tr {
+            grid-column: 2;
+            grid-row: 2;
+        }
+
+        .bcard.bl {
+            grid-column: 1;
+            grid-row: 3;
+        }
+
+        .bcard.br {
+            grid-column: 2;
+            grid-row: 3;
+        }
+
+        .citem {
+            display: flex;
+            flex-direction: column;
+            gap: 20px;
+            margin-top: -20px;
+            width: 100%;
+            max-width: 520px;
+            transition: all .25s ease;
+        }
+
+    }
+
+    @media (max-width:900px) {
+
+        .app-heading2,
+        .app-heading2::after {
+            display: none !important;
+        }
+
+        .app2-title {
+            text-align: center !important;
+            margin: 0 auto 8px !important;
+            transform: none !important;
+            padding-top: -5%;
+        }
+
+        .app3__item.is-subtitle,
+        .app3__eyebrow {
+            text-align: center !important;
+            margin: 0 auto 12px !important;
+            display: block;
+        }
+
+        .app-title+.app3__item.is-subtitle,
+        .app-title+.app3__eyebrow,
+        .app-title+p {
+            margin-top: 10px !important;
+        }
+
+        .app.app--two .app-card {
+            width: min(100%, 12000px);
+            margin: 10px auto 0;
+            padding: clamp(12px, 2vw, 18px);
+
+        }
+
+        .app.app--two .app-content {
+            margin-top: -80px !important;
+        }
+
+        #cardnews .cardNewsSwiper {
+            width: min(1400px, 92%);
+            margin: 0 auto;
+            margin-top: 10%;
+            overflow: hidden;
+        }
+
+    }
+
+    @media (max-width:884px) {
+        .bubble1 {
+            position: absolute;
+            bottom: 10%;
+            left: 9%;
+            width: 240px;
+            height: auto;
+            opacity: 0.4;
+            z-index: -1;
+        }
+    }
+
+    @media (max-width: 800px) {
+        .nav--mega {
+            position: fixed;
+            inset: 64px 0 0 0;
+            display: none;
+            flex-direction: column;
+            align-items: stretch;
+            gap: 0;
+            padding: 16px 18px 28px;
+            background: rgba(250, 250, 250, .94);
+            backdrop-filter: blur(6px);
+            border-top: 1px solid #eee;
+            z-index: 120;
+        }
+
+        body.nav-open .nav--mega {
+            display: flex;
+        }
+
+        .nav--mega .nav__item {
+            display: block;
+        }
+
+        .nav--mega .nav__item+.nav__item {
+            margin-top: 6px;
+        }
+
+
+        .nav--mega .nav__link {
+            display: block;
+            width: 100%;
+            padding: 14px 10px;
+            font-size: 25px;
+            color: rgb(153, 153, 255);
+            border-radius: 10px;
+            font-weight: 700;
+            text-align: center;
+        }
+
+        .nav--mega .has-sub .nav__menu {
+            position: static;
+            display: block;
+            padding: 0 0 8px 12px;
+            margin: 4px 0 10px;
+            background: transparent;
+            box-shadow: none;
+            border-left: 2px solid #eaeaea;
+        }
+
+        .nav--mega .nav__sublink {
+            display: block;
+            padding: 8px 6px;
+            font-size: 20px;
+            border-radius: 8px;
+        }
+
+        .nav--mega .nav__sublink+.nav__sublink {
+            margin-top: 4px;
+        }
+
+        .hamburger {
+            position: absolute;
+            left: 12px;
+            top: 50%;
+            transform: translateY(-50%);
+            width: 40px;
+            height: 25px;
+            border: 0;
+            background: transparent;
+            border-radius: 8px;
+            display: grid;
+            place-items: center;
+            z-index: 130;
+        }
+
+        .hamburger span,
+        .hamburger::before,
+        .hamburger::after {
+            content: "";
+            display: block;
+            width: 27px;
+            height: 5px;
+            background: #222;
+            border-radius: 2px;
+            transition: transform .2s ease, opacity .2s ease;
+        }
+
+
+        .hamburger::before {
+            transform: translateY(-6px);
+        }
+
+        .hamburger::after {
+            transform: translateY(6px);
+        }
+
+        body.nav-open .hamburger span {
+            opacity: 0;
+        }
+
+        body.nav-open .hamburger::before {
+            transform: rotate(45deg);
+        }
+
+        body.nav-open .hamburger::after {
+            transform: rotate(-45deg);
+        }
+
+    }
+
+
+    @media (max-width: 768px) {
+        :root {
+            --app-phone-w: clamp(280px, 80vw, 520px);
+            --app-copy-w: 90vw;
+            --app-copy-size: clamp(16px, 2.5vw + 10px, 18px);
+            --phone-shift: 60px;
+        }
+
+        .app3 {
+            grid-template-columns: 1fr;
+            text-align: center;
+        }
+
+        .app3 .app3__text {
+            margin-inline: auto;
+        }
+
+    }
+
+    #branding .branding-swiper {
+        aspect-ratio: 4/3;
+        border-radius: 14px;
+    }
+
+    @media (max-width:774px) {
+
+        .bubble1 {
+            display: none;
+        }
+
+        .accent-badge {
+            display: none;
+        }
+    }
+
+    @media (max-width: 760px) {
+        .cardNewsSwiper {
+            width: min(680px, 96%);
+        }
+
+        .cardNewsSwiper .swiper-slide {
+            width: clamp(320px, 82vw, 520px) !important;
+            aspect-ratio: 1 / 1;
+            margin-top: -10%;
+        }
+    }
+
+    @media (max-width: 700px) {
+        #detail .web-container {
+            width: calc(100% - 32px);
+        }
+
+        #detail .wgrid {
+            grid-template-columns: (1/2)fr;
+        }
+
+        #detail .wcard {
+            aspect-ratio: 16 / 11;
+        }
+
+        #detail::before {
+            background-position: center 30%;
+        }
+
+        #detail .wcard {
+            aspect-ratio: auto !important;
+            height: calc((100vh - var(--detail-head) - var(--detail-pad)*2 - var(--detail-gap)) / 2);
+            max-height: 320px;
+        }
+
+        #detail .wcard img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            object-position: center;
+            display: block;
+        }
+
+        #detail .wcard__overlay {
+            height: 25%;
+            padding: 15px;
+            font-size: clamp(16px, 3.8vw, 19px);
+        }
+
+        #detail .wlink {
+            font-size: 18px;
+            padding: 5px 12px;
+            margin-top: 6px;
+        }
+
+
+
+        @media (max-width:640px) {
+            .header__inner {
+                padding: 8px 12px;
+            }
+
+            .section {
+                padding: 64px 0 48px;
+            }
+
+            .container {
+                width: calc(100% - 24px);
+            }
+
+            .grid-3 {
+                grid-template-columns: repeat(2, 1fr);
+            }
+
+            .grid-5 {
+                grid-template-columns: repeat(2, 1fr);
+            }
+
+            .masonry {
+                column-count: 2;
+                column-gap: 10px;
+            }
+
+            .masonry__item {
+                margin-bottom: 10px;
+            }
+
+            .hero__title {
+                font-size: clamp(34px, 8vw, 54px);
+            }
+
+            .hero__subtitle {
+                font-size: clamp(14px, 3.4vw, 16px);
+            }
+
+            .tall {
+                height: 60vh;
+            }
+
+            :root {
+                --headerH: 60px;
+                --gapY: 5px;
+            }
+
+            .wgrid {
+                display: grid;
+                grid-template-columns: repeat(2, minmax(0, 1fr));
+                column-gap: 18px;
+                row-gap: 20px;
+            }
+
+            .witem {
+                justify-self: stretch;
+            }
+
+            .witem .wcard {
+                padding: 14px;
+                border-radius: 16px;
+            }
+
+            .witem .wcard img {
+                width: 100%;
+                aspect-ratio: 4/5;
+                object-fit: cover;
+                border-radius: 14px;
+                display: block;
+            }
+
+            .wlabel {
+                display: none !important;
+            }
+
+            .wmeta {
+                margin-top: 10px;
+                display: flex;
+                flex-wrap: wrap;
+                gap: 8px 10px;
+                align-items: center;
+                font-size: 15px;
+            }
+
+            .wmeta .wbadge {
+                padding: 4px 8px;
+                font-size: 13px;
+            }
+
+            .citem {
+                width: 100%;
+                max-width: 400px;
+                margin: 0 auto;
+                margin-top: -5%;
+                padding-top: 2%;
+            }
+        }
+
+
+
+
+
+        @media (max-width: 520px) {
+            .branding__frame {
+                grid-template-columns: 1fr;
+                grid-template-rows: auto repeat(4, auto);
+            }
+
+            .bcard.tl,
+            .bcard.tr,
+            .bcard.bl,
+            .bcard.br {
+                grid-column: 1;
+            }
+        }
+
+        @media (max-width:500px) {
+
+            .bubble1 {
+                display: none;
+            }
+
+            .bubble2 {
+                display: none;
+            }
+
+            .bubble3 {
+                display: none;
+            }
+
+            .portfolio-title {
+                font-size: 4rem;
+            }
+        }
+
+        @media (max-width:400px) {
+
+            .grid-3,
+            .grid-5 {
+                grid-template-columns: 1fr;
+            }
+
+            .masonry {
+                column-count: 1;
+            }
+
+            .section-title {
+                font-size: clamp(24px, 7vw, 34px);
+            }
+
+            .btn {
+                padding: 10px 14px;
+            }
+
+            .carousel__item {
+                min-width: 90%;
+            }
+
+            .contact-info {
+                flex: 1;
+                max-width: 500px;
+            }
+        }
+
+        @media (max-width:375px) {
+            .header__inner {
+                padding: 6px 10px;
+            }
+
+            .section {
+                padding: 58px 0 42px;
+            }
+
+            .accent-badge {
+                left: 12px;
+                bottom: 12px;
+                padding: 6px 10px;
+            }
+
+
+            .chip {
+                padding: 5px 9px;
+                font-size: .85rem;
+            }
+
+            .form__row {
+                grid-template-columns: 1fr;
+                gap: 8px;
+            }
+
+            .contact-info {
+                flex: 1;
+                max-width: 700px;
+            }
+
+            .contact-info h2 {
+                font-size: 10px;
+                margin-bottom: 20px;
+            }
+
+            .contact-info p {
+                font-size: 10px;
+                margin: 10px 0;
+            }
+        }
+    }
+    /* === Responsive Patch v2 (no-HTML-change) ======================= */
+
+/* 공통: 글깨짐/오버플로 보호 */
+html { -webkit-text-size-adjust: 100%; text-size-adjust: 100%; }
+body { overflow-wrap: anywhere; word-break: keep-all; }
+
+/* 모바일 내비 열렸을 때 백그라운드 스크롤 잠금 */
+body.nav-open { overflow: hidden; }
+body.nav-open #fp { overflow: hidden; }
+
+/* 상단 헤더 안정화 */
+.header{ position: fixed; inset: 0 auto auto 0; right: 0; z-index: 2000; }
+.header__inner{ padding-inline: clamp(12px, 3vw, 24px); }
+
+/* 햄버거 버튼 위치/터치영역 보강 (이미 JS로 생성됨) */
+.hamburger{
+  position:absolute; left:12px; top:50%; transform:translateY(-50%);
+  width:42px; height:32px; display:grid; place-items:center;
+  background: transparent; border:0; z-index:2100; border-radius:8px;
+  -webkit-tap-highlight-color: transparent;
+}
+.hamburger span, .hamburger::before, .hamburger::after{
+  content:""; display:block; width:26px; height:3px; background:#222; border-radius:2px;
+  transition: transform .18s ease, opacity .18s ease;
+}
+.hamburger::before{ transform: translateY(-7px); }
+.hamburger::after{  transform: translateY( 7px); }
+body.nav-open .hamburger span{ opacity:0; }
+body.nav-open .hamburger::before{ transform: rotate(45deg); }
+body.nav-open .hamburger::after{  transform: rotate(-45deg); }
+
+/* 모바일 내비 드로어(기존 .nav--mega를 고정 메뉴로 사용) */
+@media (max-width: 800px){
+  .nav--mega{
+    position: fixed; inset: 64px 0 0 0;
+    display: none; flex-direction: column; align-items: stretch; gap: 0;
+    padding: 16px 18px 28px;
+    background: rgba(250,250,250,.94);
+    backdrop-filter: blur(6px);
+    border-top: 1px solid #eee;
+    z-index: 2050;
+  }
+  body.nav-open .nav--mega{ display: flex; }
+
+  /* 바깥 어둡게 (오버레이) */
+  body.nav-open::after{
+    content:""; position:fixed; inset:0; background: rgba(0,0,0,.35); z-index:2040;
+  }
+
+  /* 링크 사이즈/가독성 */
+  .nav--mega .nav__link{
+    display:block; width:100%; padding:14px 10px;
+    font-size: 22px; text-align:center; border-radius:10px;
+  }
+  .nav--mega .nav__sublink{ padding:10px 8px; font-size:18px; }
+}
+
+/* 로고 크기(작은 화면) */
+@media (max-width: 1000px){
+  .header__inner > a > img{ width: 150px; height:auto; }
+}
+
+/* =================== 앱 디자인 1(훌쩍) – 여백 살짝 증가 =================== */
+/* 데스크톱: 카드와 "프로세스" 문장 주변 여백 + 타이포 미세조정 */
+.app3__item.is-copy > p.app--one-p{
+  margin: clamp(12px, 1.2vw, 18px) 0 clamp(24px, 1.6vw, 28px);
+  line-height: 1.65;
+}
+.app.app--one .app-card{
+  width: 82%;
+  padding: clamp(16px, 1.6vw, 24px);
+  margin-top: clamp(48px, 4vw, 72px);
+}
+
+/* 버튼과 텍스트 간격 조금 더 */
+.app--one-p > a{ margin-left: 10px; }
+
+/* 1024px 이하: 텍스트/카드가 자연스럽게 한 줄 레이아웃에서 세로 스택으로 */
+@media (max-width: 1024px){
+  .app3{ grid-template-columns: 1fr !important; gap: clamp(18px, 3.4vw, 36px) !important; }
+  .app3__item.is-media{ transform: none; }
+  .app-title{ margin: 0 clamp(16px,4vw,24px) 8px !important; text-align: left !important; }
+  .app3__item.is-copy > p.app--one-p{
+    max-width: min(560px, 80vw); margin-left: clamp(16px,4vw,24px) !important;
+    font-size: clamp(14px, 2.2vw, 18px); line-height: 1.6;
+  }
+  .app.app--one .app-card{
+    width: min(520px, 85vw) !important; margin: 14px auto 0 !important;
+    padding: clamp(14px, 2.6vw, 20px) !important;
+  }
+}
+
+/* 아주 작은 화면(<=640px): 타이틀/본문 크기 안정화 & 버튼 터치영역 확보 */
+@media (max-width: 640px){
+  .app-title{ font-size: clamp(34px, 10vw, 44px); }
+  .app--one-p > a{ padding: 10px 18px; font-size: 15px; }
+}
+
+/* =================== 카드뉴스: 모바일에서도 보기 좋게 =================== */
+@media (max-width: 760px){
+  .cardNewsSwiper .swiper-slide{
+    width: clamp(280px, 86vw, 520px) !important;
+    margin-top: 0;        /* 위로 들리는 현상 방지 */
+  }
+}
+
+/* =================== 접근성/포커스 가시성 =================== */
+.nav__link:focus-visible,
+.nav__sublink:focus-visible,
+a:focus-visible{
+  outline: 2px solid #2f6e5f; outline-offset: 3px;
+}
+
+/* ==== FIX: 햄버거 버튼은 모바일에서만 보이기 ==== */
+.hamburger{ display:none !important; } 
+@media (max-width:800px){
+  .hamburger{ display:grid !important; } 
+}
+body.nav-open::after{
+  pointer-events: none !important;
+}
+
+@media (max-width:800px){
+  .nav--mega{
+    z-index: 5001 !important;
+    pointer-events: auto;           /* 혹시 모를 상속 이슈 방지 */
+  }
+  .header{
+    z-index: 5002 !important;       /* 헤더는 최상단(메뉴 위 영역만) */
+  }
+}
+
+.hamburger{ display: none !important; }
+@media (max-width:800px){
+  .hamburger{ display: grid !important; }
+}
+
+/* ==== 햄버거 막대 간격 줄이기 ==== */
+.hamburger span,
+.hamburger::before,
+.hamburger::after{
+  content:"";
+  display:block;
+  width:24px;          /* 막대 길이 */
+  height:3px;          /* 두께 */
+  background:#222;
+  border-radius:2px;
+  transition: transform .18s ease, opacity .18s ease;
+  position:relative;
+}
+
+/* 기존 translateY 간격: -7px / +7px → 살짝 좁힘 */
+.hamburger::before{ transform: translateY(-2px); }
+.hamburger::after{  transform: translateY( 2px); }
+
+/* 열렸을 때(X모양) 변환은 동일하게 유지 */
+body.nav-open .hamburger span{ opacity:0; }
+body.nav-open .hamburger::before{ transform: rotate(45deg); top:-0px; }
+body.nav-open .hamburger::after{  transform: rotate(-45deg); top:-6px; }
+
+/* ==== Hooljeok(앱 디자인1) 간격 조정 ==== */
+
+
+
+
+/* ==== 425px 이하 모바일 전용 SNS Card 조정 ==== */
+@media (max-width: 425px) {
+
+  /* 타이틀 글자 크기 줄이기 + 아래로 조금 내리기 */
+  .sns-title, .snsCard .app-title {
+    font-size: 22px;       /* 원래 28~32px쯤 → 모바일은 작게 */
+    margin-top: 500px;      /* 화면 상단에서 충분히 띄움 */
+    margin-bottom: 18px;   /* 카드와 간격 */
+    text-align: center;    /* 중앙정렬 유지 */
+  }
+
+  /* 카드 위치 조금 아래로 */
+  .snsCard .cardNewsSwiper {
+    margin-top: 10px;      /* 타이틀과 살짝 간격 */
+    margin-bottom: 30px;   /* 밑에 여백 */
+  }
+
+  /* 카드 안쪽 글자도 줄이기 */
+  .snsCard .cardNewsSwiper .swiper-slide {
+    font-size: 14px;       /* 원래 16px → 줄임 */
+  }
+
+  /* 카드 이미지가 너무 커서 잘리면 높이 조절 */
+  .snsCard .cardNewsSwiper img {
+    max-height: 280px;  
+    object-fit: contain;  
+  }
+}
+
+/* ==== 모바일(425px 이하) Hooljeok 섹션 간격 확실히 벌리기 ==== */
+@media (max-width: 425px){
+  /* 섹션 전체 상단 여백 조금 */
+  #app.app.app--one { padding-top: 16px !important; }
+
+  /* 타이틀(Hooljeok) 글씨 조금 줄이고 아래 간격 크게 */
+  #app.app.app--one .app3 .app-title{
+    font-size: 28px !important;
+    line-height: 1.2 !important;
+    margin: 28px 0 16px !important;   /* ↓ 이 값 키우면 더 벌어짐 */
+    text-align: left !important;
+    margin-inline: clamp(16px,4vw,24px) auto !important;
+  }
+
+  /* '국내 여행자들을 위한 리뷰앱 + 프로세스' 줄 */
+  #app.app.app--one .app3 .app--one-p{
+    margin: 8px 0 18px !important;    /* ← 여기 더 키우면 버튼~카드 사이 벌어짐 */
+    margin-left: clamp(16px,4vw,24px) !important;
+    margin-right: auto !important;
+    font-size: 15px !important;
+    line-height: 1.55 !important;
+    padding: 0 !important;            /* 이전에 들어간 padding-bottom:50% 무효화 */
+  }
+  #app.app.app--one .app3 .app--one-p a{
+    margin-left: 8px !important;      /* ‘프로세스’ 버튼 살짝 띄움 */
+  }
+
+  /* 설명 카드(말풍선) 위치 더 아래로 */
+  #app.app.app--one .app-card{
+    width: min(520px, 85vw) !important;
+    margin: 20px auto 0 !important;   /* ↑ 이 값으로 더 내릴 수 있음 */
+    padding: clamp(14px, 3.5vw, 20px) !important;
+  }
+}
+
+/* ====== 425px 이하 - SNS Card 타이틀/카드 간격 & 크기 ====== */
+@media (max-width:425px){
+  /* 타이틀(SNS Card) 글자 줄이고 아래로 내리기 */
+  #cardnews .web-title{
+    font-size: 22px !important;
+    line-height: 1.2 !important;
+    margin: 20px 0 14px !important;  /* ↑ 타이틀 위, ↓ 타이틀 아래 */
+    text-align: center !important;
+  }
+  /* 카드 컨테이너를 더 아래로 */
+  #cardnews .cardNewsSwiper{
+    width: min(92vw, 420px) !important;
+    margin: 10px auto 28px !important;
+    overflow: hidden !important;
+  }
+  /* 카드 자체 폭 (기존 규칙들이 많아서 !important로 고정) */
+  #cardnews .cardNewsSwiper .swiper-slide{
+    width: clamp(260px, 86vw, 380px) !important;
+  }
+}
+
+/* ====== 425px 이하 - Hooljeok 섹션 간격 ====== */
+@media (max-width:425px){
+  /* 섹션 상단 살짝 띄우기 */
+  #app.app.app--one{ padding-top: 16px !important; }
+
+  /* Hooljeok 타이틀 */
+  #app.app.app--one .app3 .app-title{
+    font-size: 28px !important;
+    margin: 24px 0 14px !important;   /* 마지막 값 늘리면 더 내려감 */
+    text-align: left !important;
+    margin-inline: clamp(16px,4vw,24px) auto !important;
+  }
+
+  /* ‘국내 여행자들을 위한 리뷰앱 + 프로세스’ 줄 */
+  #app.app.app--one .app3 .app--one-p{
+    margin: 8px 0 18px !important;    /* ← 이 값 키우면 버튼~카드 더 벌어짐 */
+    margin-left: clamp(16px,4vw,24px) !important;
+    margin-right: auto !important;
+    font-size: 15px !important;
+    line-height: 1.55 !important;
+    padding: 0 !important;            /* 이전에 들어간 padding-x% 무효화 */
+  }
+  #app.app.app--one .app3 .app--one-p a{
+    margin-left: 8px !important;      /* ‘프로세스’ 버튼과 텍스트 사이 */
+  }
+
+  /* 설명 카드(말풍선) 더 아래로 */
+  #app.app.app--one .app-card{
+    width: min(520px, 85vw) !important;
+    margin: 22px auto 0 !important;   /* 이 값 더 키우면 카드가 더 내려감 */
+    padding: clamp(14px, 3.5vw, 20px) !important;
+  }
+}
+
+
