@@ -341,3 +341,40 @@ addEventListener("load", () => {
     if (!withinNav && !withinBtn) closeNav();
   }, true);
 })();
+(function addIntroSkip(){
+  const overlay = document.getElementById('video-intro');
+  if(!overlay) return;
+
+  const btn = document.createElement('button');
+  btn.type = 'button';
+  btn.className = 'video-intro__skip';
+  btn.textContent = 'Skip →';
+  overlay.appendChild(btn);
+
+  const endIntroAndGoStart = () => {
+    // 시작 화면 후보: #intro > #home > .hero(섹션)
+    const target =
+      document.getElementById('intro') ||
+      document.getElementById('home')  ||
+      document.querySelector('.hero, .section.hero');
+
+    overlay.classList.add('is-hide');
+    setTimeout(() => {
+      overlay.remove();
+      document.body.classList.remove('intro-active');
+
+      if (target) {
+        // 고정 헤더가 있으면 offset을 빼고 스크롤(예: 72px)
+        const HEADER_OFFSET = 0; // 필요 시 72 등으로 조정
+        const y = target.getBoundingClientRect().top + window.pageYOffset - HEADER_OFFSET;
+        window.scrollTo({ top: y, behavior: 'smooth' });
+      } else {
+        // 타깃이 없으면 페이지 맨 위
+        window.scrollTo({ top: 0, behavior: 'smooth' });
+      }
+    }, 400);
+  };
+
+  btn.addEventListener('click', endIntroAndGoStart, { once:true });
+})();
+

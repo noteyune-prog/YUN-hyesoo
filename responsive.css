@@ -407,6 +407,7 @@
     }
 
     @media (max-width:900px) {
+
         .app-heading,
         .app-heading::after {
             display: none !important;
@@ -909,398 +910,695 @@
                 margin-top: -5%;
                 padding-top: 2%;
             }
+
+            @media (max-width:500px) {
+
+                .bubble1 {
+                    display: none;
+                }
+
+                .bubble2 {
+                    display: none;
+                }
+
+                .bubble3 {
+                    display: none;
+                }
+
+                .portfolio-title {
+                    font-size: 4rem;
+                }
+            }
+
+            @media (max-width:400px) {
+
+                .grid-3,
+                .grid-5 {
+                    grid-template-columns: 1fr;
+                }
+
+                .masonry {
+                    column-count: 1;
+                }
+
+                .section-title {
+                    font-size: clamp(24px, 7vw, 34px);
+                }
+
+                .btn {
+                    padding: 10px 14px;
+                }
+
+                .carousel__item {
+                    min-width: 90%;
+                }
+
+                .contact-info {
+                    flex: 1;
+                    max-width: 500px;
+                }
+            }
+
+            @media (max-width:375px) {
+                
+                .header__inner {
+                    padding: 6px 10px;
+                }
+
+                .section {
+                    padding: 58px 0 42px;
+                }
+
+                .accent-badge {
+                    left: 12px;
+                    bottom: 12px;
+                    padding: 6px 10px;
+                }
+
+
+                .chip {
+                    padding: 5px 9px;
+                    font-size: .85rem;
+                }
+
+                .form__row {
+                    grid-template-columns: 1fr;
+                    gap: 8px;
+                }
+
+                .contact-info {
+                    flex: 1;
+                    max-width: 700px;
+                }
+
+                .contact-info h2 {
+                    font-size: 10px;
+                    margin-bottom: 20px;
+                }
+
+                .contact-info p {
+                    font-size: 10px;
+                    margin: 10px 0;
+                }
+            }
+
+            .about__photo-wrap {
+                height: 110px;
+                margin-top: 10%;
+            }
+
+            #about .about__photo {
+                max-width: 240px;
+                width: min(86%, 350px);
+            }
+
+            #about .section-title {
+                font-size: clamp(28px, 3.8vw, 68px);
+                margin-top: 40%;
+            }
+
+            #about .lead {
+                font-size: clamp(13px, 3.8vw, 15px) !important;
+                line-height: 2;
+                width: min(560px, 86%);
+                margin: 9px auto 10px;
+                text-align: center;
+                word-break: keep-all;
+            }
+
+            #about .tool-icons img {
+                width: 30px;
+            }
+
+            #web .wgrid {
+                grid-template-columns: repeat(2, minmax(120px, 1fr));
+                column-gap: 10px;
+                row-gap: 35px;
+            }
+
+            #web .witem .wcard-box {
+                padding: 5px;
+                border-radius: 0 !important;
+            }
+
+            #web .witem .wthumb {
+                display: block;
+                aspect-ratio: 1 / 1;
+                border-radius: 0 !important;
+                overflow: hidden;
+            }
+
+            #web .witem .wthumb img {
+                width: 100%;
+                height: 100%;
+                object-fit: cover;
+                border-radius: 0 !important
+            }
+
+            .section.app.app--one {
+                padding-top: 50px;
+            }
+
+            #web .wlabel {
+                transform: scale(.80);
+            }
+
+            #web .wbads {
+                gap: 4px 5px;
+            }
+
+            #web.section {
+                padding-top: 0 !important;
+                margin-top: -12px;
+            }
+
+            #app.section.app.app--one .app3__item.is-media img {
+                width: min(380px, 72vw) !important;
+                height: auto;
+            }
+                .app--two .app3__item img {
+                    width: min(240px, 65vw) !important;
+                    height: auto !important;
+                    display: block;
+                    margin: 0 auto;
+                }
+                
+                
+
+                html {
+                    -webkit-text-size-adjust: 100%;
+                    text-size-adjust: 100%;
+                }
+
+                body {
+                    overflow-wrap: anywhere;
+                    word-break: keep-all;
+                }
+
+                body.nav-open {
+                    overflow: hidden;
+                }
+
+                body.nav-open #fp {
+                    overflow: hidden;
+                }
+
+                .header {
+                    position: fixed;
+                    inset: 0 auto auto 0;
+                    right: 0;
+                    z-index: 2000;
+                }
+
+                .header__inner {
+                    padding-inline: clamp(12px, 3vw, 24px);
+                }
+
+                /* 햄버거 버튼 위치/터치영역 보강 (이미 JS로 생성됨) */
+                .hamburger {
+                    position: absolute;
+                    left: 12px;
+                    top: 50%;
+                    transform: translateY(-50%);
+                    width: 42px;
+                    height: 32px;
+                    display: grid;
+                    place-items: center;
+                    background: transparent;
+                    border: 0;
+                    z-index: 2100;
+                    border-radius: 8px;
+                    -webkit-tap-highlight-color: transparent;
+                }
+
+                .hamburger span,
+                .hamburger::before,
+                .hamburger::after {
+                    content: "";
+                    display: block;
+                    width: 26px;
+                    height: 3px;
+                    background: #222;
+                    border-radius: 2px;
+                    transition: transform .18s ease, opacity .18s ease;
+                }
+
+                .hamburger::before {
+                    transform: translateY(-7px);
+                }
+
+                .hamburger::after {
+                    transform: translateY(7px);
+                }
+
+                body.nav-open .hamburger span {
+                    opacity: 0;
+                }
+
+                body.nav-open .hamburger::before {
+                    transform: rotate(45deg);
+                }
+
+                body.nav-open .hamburger::after {
+                    transform: rotate(-45deg);
+                }
+
+                /* 모바일 내비 드로어(기존 .nav--mega를 고정 메뉴로 사용) */
+                @media (max-width: 800px) {
+                    .nav--mega {
+                        position: fixed;
+                        inset: 64px 0 0 0;
+                        display: none;
+                        flex-direction: column;
+                        align-items: stretch;
+                        gap: 0;
+                        padding: 16px 18px 28px;
+                        background: rgba(250, 250, 250, .94);
+                        backdrop-filter: blur(6px);
+                        border-top: 1px solid #eee;
+                        z-index: 2050;
+                    }
+
+                    body.nav-open .nav--mega {
+                        display: flex;
+                    }
+
+                    /* 바깥 어둡게 (오버레이) */
+                    body.nav-open::after {
+                        content: "";
+                        position: fixed;
+                        inset: 0;
+                        background: rgba(0, 0, 0, .35);
+                        z-index: 2040;
+                    }
+
+                    /* 링크 사이즈/가독성 */
+                    .nav--mega .nav__link {
+                        display: block;
+                        width: 100%;
+                        padding: 14px 10px;
+                        font-size: 22px;
+                        text-align: center;
+                        border-radius: 10px;
+                    }
+
+                    .nav--mega .nav__sublink {
+                        padding: 10px 8px;
+                        font-size: 18px;
+                    }
+                }
+
+                /* 로고 크기(작은 화면) */
+                @media (max-width: 1000px) {
+                    .header__inner>a>img {
+                        width: 150px;
+                        height: auto;
+                    }
+                }
+
+                /* =================== 앱 디자인 1(훌쩍) – 여백 살짝 증가 =================== */
+                /* 데스크톱: 카드와 "프로세스" 문장 주변 여백 + 타이포 미세조정 */
+                .app3__item.is-copy>p.app--one-p {
+                    margin: clamp(12px, 1.2vw, 18px) 0 clamp(24px, 1.6vw, 28px);
+                    line-height: 1.65;
+                }
+
+                .app.app--one .app-card {
+                    display: none;
+                }
+                .app.app--two .app-card {
+                    display: none;
+                }
+
+                /* 1024px 이하: 텍스트/카드가 자연스럽게 한 줄 레이아웃에서 세로 스택으로 */
+                @media (max-width: 1024px) {
+                    .app3 {
+                        grid-template-columns: 1fr !important;
+                        gap: clamp(18px, 3.4vw, 36px) !important;
+                    }
+
+                    .app3__item.is-media {
+                        transform: none;
+                    }
+
+                    .app-title {
+                        margin: 0 clamp(16px, 4vw, 24px) 8px !important;
+                        text-align: left !important;
+                    }
+
+                    .app3__item.is-copy>p.app--one-p {
+                        max-width: min(560px, 80vw);
+                        margin-left: clamp(16px, 4vw, 24px) !important;
+                        font-size: clamp(14px, 2.2vw, 18px);
+                        line-height: 1.6;
+                    }
+
+                    .app.app--one .app-card {
+                        width: min(520px, 85vw) !important;
+                        margin: 14px auto 0 !important;
+                        padding: clamp(14px, 2.6vw, 20px) !important;
+                    }
+                }
+
+                /* 아주 작은 화면(<=640px): 타이틀/본문 크기 안정화 & 버튼 터치영역 확보 */
+                @media (max-width: 640px) {
+                    .app-title {
+                        font-size: clamp(34px, 10vw, 44px);
+                    }
+
+                    .app--one-p>a {
+                        padding: 10px 18px;
+                        font-size: 15px;
+                    }
+                }
+
+                /* =================== 카드뉴스: 모바일에서도 보기 좋게 =================== */
+                @media (max-width: 760px) {
+                    .cardNewsSwiper .swiper-slide {
+                        width: clamp(280px, 86vw, 520px) !important;
+                        margin-top: 0;
+                        /* 위로 들리는 현상 방지 */
+                    }
+                }
+
+                /* =================== 접근성/포커스 가시성 =================== */
+                .nav__link:focus-visible,
+                .nav__sublink:focus-visible,
+                a:focus-visible {
+                    outline: 2px solid #2f6e5f;
+                    outline-offset: 3px;
+                }
+
+                /* ==== FIX: 햄버거 버튼은 모바일에서만 보이기 ==== */
+                .hamburger {
+                    display: none !important;
+                }
+
+                @media (max-width:800px) {
+                    .hamburger {
+                        display: grid !important;
+                    }
+                }
+
+                body.nav-open::after {
+                    pointer-events: none !important;
+                }
+
+                @media (max-width:800px) {
+                    .nav--mega {
+                        z-index: 5001 !important;
+                        pointer-events: auto;
+                        /* 혹시 모를 상속 이슈 방지 */
+                    }
+
+                    .header {
+                        z-index: 5002 !important;
+                        /* 헤더는 최상단(메뉴 위 영역만) */
+                    }
+                }
+
+                .hamburger {
+                    display: none !important;
+                }
+
+                @media (max-width:800px) {
+                    .hamburger {
+                        display: grid !important;
+                    }
+                }
+
+                /* ==== 햄버거 막대 간격 줄이기 ==== */
+                .hamburger span,
+                .hamburger::before,
+                .hamburger::after {
+                    content: "";
+                    display: block;
+                    width: 24px;
+                    /* 막대 길이 */
+                    height: 3px;
+                    /* 두께 */
+                    background: #222;
+                    border-radius: 2px;
+                    transition: transform .18s ease, opacity .18s ease;
+                    position: relative;
+                }
+
+                /* 기존 translateY 간격: -7px / +7px → 살짝 좁힘 */
+                .hamburger::before {
+                    transform: translateY(-2px);
+                }
+
+                .hamburger::after {
+                    transform: translateY(2px);
+                }
+
+                /* 열렸을 때(X 모양) */
+                body.nav-open .hamburger span {
+                    opacity: 0;
+                }
+
+                body.nav-open .hamburger::before {
+                    transform: rotate(45deg);
+                    top: 0;
+                }
+
+                body.nav-open .hamburger::after {
+                    transform: rotate(-45deg);
+                    top: -6px;
+                }
+            }
         }
-
-
-
-
-
-        @media (max-width: 520px) {
-            .branding__frame {
-                grid-template-columns: 1fr;
-                grid-template-rows: auto repeat(4, auto);
-            }
-
-            .bcard.tl,
-            .bcard.tr,
-            .bcard.bl,
-            .bcard.br {
-                grid-column: 1;
-            }
-        }
-
-        @media (max-width:500px) {
-
-            .bubble1 {
-                display: none;
-            }
-
-            .bubble2 {
-                display: none;
-            }
-
-            .bubble3 {
-                display: none;
-            }
-
-            .portfolio-title {
-                font-size: 4rem;
-            }
-        }
-
-        @media (max-width:400px) {
-
-            .grid-3,
-            .grid-5 {
-                grid-template-columns: 1fr;
-            }
-
-            .masonry {
-                column-count: 1;
-            }
-
-            .section-title {
-                font-size: clamp(24px, 7vw, 34px);
-            }
-
-            .btn {
-                padding: 10px 14px;
-            }
-
-            .carousel__item {
-                min-width: 90%;
-            }
-
-            .contact-info {
-                flex: 1;
-                max-width: 500px;
-            }
-        }
-
-        @media (max-width:375px) {
-            .header__inner {
-                padding: 6px 10px;
-            }
-
-            .section {
-                padding: 58px 0 42px;
-            }
-
-            .accent-badge {
-                left: 12px;
-                bottom: 12px;
-                padding: 6px 10px;
-            }
-
-
-            .chip {
-                padding: 5px 9px;
-                font-size: .85rem;
-            }
-
-            .form__row {
-                grid-template-columns: 1fr;
-                gap: 8px;
-            }
-
-            .contact-info {
-                flex: 1;
-                max-width: 700px;
-            }
-
-            .contact-info h2 {
-                font-size: 10px;
-                margin-bottom: 20px;
-            }
-
-            .contact-info p {
-                font-size: 10px;
-                margin: 10px 0;
-            }
-        }
-    }
-    /* === Responsive Patch v2 (no-HTML-change) ======================= */
-
-/* 공통: 글깨짐/오버플로 보호 */
-html { -webkit-text-size-adjust: 100%; text-size-adjust: 100%; }
-body { overflow-wrap: anywhere; word-break: keep-all; }
-
-/* 모바일 내비 열렸을 때 백그라운드 스크롤 잠금 */
-body.nav-open { overflow: hidden; }
-body.nav-open #fp { overflow: hidden; }
-
-/* 상단 헤더 안정화 */
-.header{ position: fixed; inset: 0 auto auto 0; right: 0; z-index: 2000; }
-.header__inner{ padding-inline: clamp(12px, 3vw, 24px); }
-
-/* 햄버거 버튼 위치/터치영역 보강 (이미 JS로 생성됨) */
-.hamburger{
-  position:absolute; left:12px; top:50%; transform:translateY(-50%);
-  width:42px; height:32px; display:grid; place-items:center;
-  background: transparent; border:0; z-index:2100; border-radius:8px;
-  -webkit-tap-highlight-color: transparent;
-}
-.hamburger span, .hamburger::before, .hamburger::after{
-  content:""; display:block; width:26px; height:3px; background:#222; border-radius:2px;
-  transition: transform .18s ease, opacity .18s ease;
-}
-.hamburger::before{ transform: translateY(-7px); }
-.hamburger::after{  transform: translateY( 7px); }
-body.nav-open .hamburger span{ opacity:0; }
-body.nav-open .hamburger::before{ transform: rotate(45deg); }
-body.nav-open .hamburger::after{  transform: rotate(-45deg); }
-
-/* 모바일 내비 드로어(기존 .nav--mega를 고정 메뉴로 사용) */
-@media (max-width: 800px){
-  .nav--mega{
-    position: fixed; inset: 64px 0 0 0;
-    display: none; flex-direction: column; align-items: stretch; gap: 0;
-    padding: 16px 18px 28px;
-    background: rgba(250,250,250,.94);
-    backdrop-filter: blur(6px);
-    border-top: 1px solid #eee;
-    z-index: 2050;
-  }
-  body.nav-open .nav--mega{ display: flex; }
-
-  /* 바깥 어둡게 (오버레이) */
-  body.nav-open::after{
-    content:""; position:fixed; inset:0; background: rgba(0,0,0,.35); z-index:2040;
+        /* 모바일 전반에서 줄이기 */
+@media (max-width: 800px) {
+  /* 큰 카테고리 탭 */
+  .nav--mega .nav__link {
+    font-size: 16px !important;   /* 기존 x-large 덮기 */
+    padding: 6px 8px !important;   /* 살짝 촘촘하게 */
+    line-height: 1.2;
   }
 
-  /* 링크 사이즈/가독성 */
-  .nav--mega .nav__link{
-    display:block; width:100%; padding:14px 10px;
-    font-size: 22px; text-align:center; border-radius:10px;
+  /* 하위 메뉴 항목 */
+  .nav--mega .nav__sublink {
+    font-size: 14px !important;    /* 기존 large 덮기 */
+    padding: 10px 8px !important;  /* 기존 15px → 10px */
+    line-height: 1.25;
   }
-  .nav--mega .nav__sublink{ padding:10px 8px; font-size:18px; }
-}
 
-/* 로고 크기(작은 화면) */
-@media (max-width: 1000px){
-  .header__inner > a > img{ width: 150px; height:auto; }
-}
-
-/* =================== 앱 디자인 1(훌쩍) – 여백 살짝 증가 =================== */
-/* 데스크톱: 카드와 "프로세스" 문장 주변 여백 + 타이포 미세조정 */
-.app3__item.is-copy > p.app--one-p{
-  margin: clamp(12px, 1.2vw, 18px) 0 clamp(24px, 1.6vw, 28px);
-  line-height: 1.65;
-}
-.app.app--one .app-card{
-  width: 82%;
-  padding: clamp(16px, 1.6vw, 24px);
-  margin-top: clamp(48px, 4vw, 72px);
-}
-
-/* 버튼과 텍스트 간격 조금 더 */
-.app--one-p > a{ margin-left: 10px; }
-
-/* 1024px 이하: 텍스트/카드가 자연스럽게 한 줄 레이아웃에서 세로 스택으로 */
-@media (max-width: 1024px){
-  .app3{ grid-template-columns: 1fr !important; gap: clamp(18px, 3.4vw, 36px) !important; }
-  .app3__item.is-media{ transform: none; }
-  .app-title{ margin: 0 clamp(16px,4vw,24px) 8px !important; text-align: left !important; }
-  .app3__item.is-copy > p.app--one-p{
-    max-width: min(560px, 80vw); margin-left: clamp(16px,4vw,24px) !important;
-    font-size: clamp(14px, 2.2vw, 18px); line-height: 1.6;
-  }
-  .app.app--one .app-card{
-    width: min(520px, 85vw) !important; margin: 14px auto 0 !important;
-    padding: clamp(14px, 2.6vw, 20px) !important;
+  /* 드롭다운 컨테이너 간격도 살짝 축소 (선택) */
+  .has-sub .nav__menu {
+    min-width: 140px;
+    padding: 4px 6px;
   }
 }
 
-/* 아주 작은 화면(<=640px): 타이틀/본문 크기 안정화 & 버튼 터치영역 확보 */
-@media (max-width: 640px){
-  .app-title{ font-size: clamp(34px, 10vw, 44px); }
-  .app--one-p > a{ padding: 10px 18px; font-size: 15px; }
+/* 375px에서는 한 단계 더 타이트하게 */
+@media (max-width: 375px) {
+  .nav--mega .nav__link { font-size: 15px !important; padding: 6px 6px !important; }
+  .nav--mega .nav__sublink { font-size: 13px !important; padding: 8px 6px !important; }
+  
 }
+/* 375~425px: SNS Card를 원본 비율로 축소 (크기 = 가로 너비만 제한) */
+@media (max-width: 425px) {
+  /* 슬라이드 박스가 정사각형 강제하지 않게 */
+  #cardnews .cardNewsSwiper .swiper-wrapper .swiper-slide{
+    width: min(92vw, 420px) !important;
+    height: auto !important;
+    aspect-ratio: auto !important;     /* ← 이게 핵심: 1/1 제거 */
+    display: block !important;
+    margin: 0 auto !important;
+  }
 
-/* =================== 카드뉴스: 모바일에서도 보기 좋게 =================== */
-@media (max-width: 760px){
-  .cardNewsSwiper .swiper-slide{
-    width: clamp(280px, 86vw, 520px) !important;
-    margin-top: 0;        /* 위로 들리는 현상 방지 */
+  /* 이미지를 '채우기' 대신 '다 보이게' */
+  #cardnews .cardNewsSwiper .swiper-slide img{
+    width: 100% !important;
+    height: auto !important;           /* ← 가로에 맞춰 세로가 비율대로 따라감 */
+    object-fit: contain !important;    /* ← 잘림 없이 전체 표시 */
+    display: block !important;
+    border-radius: 14px !important;
+  }
+
+  /* (배경이미지를 썼다면) */
+  #cardnews .cardNewsSwiper .swiper-slide .thumb{
+    background-size: contain !important;
+    background-position: center !important;
+    background-repeat: no-repeat !important;
+    aspect-ratio: auto !important;
   }
 }
-
-/* =================== 접근성/포커스 가시성 =================== */
-.nav__link:focus-visible,
-.nav__sublink:focus-visible,
-a:focus-visible{
-  outline: 2px solid #2f6e5f; outline-offset: 3px;
-}
-
-/* ==== FIX: 햄버거 버튼은 모바일에서만 보이기 ==== */
-.hamburger{ display:none !important; } 
-@media (max-width:800px){
-  .hamburger{ display:grid !important; } 
-}
-body.nav-open::after{
-  pointer-events: none !important;
-}
-
-@media (max-width:800px){
-  .nav--mega{
-    z-index: 5001 !important;
-    pointer-events: auto;           /* 혹시 모를 상속 이슈 방지 */
+/* == 모바일에서 SNS Card 제목 위치/크기 조정 (≤425px) == */
+@media (max-width: 425px) {
+  /* 섹션 자체를 좀 더 아래에서 시작: 헤더와 겹침 방지 */
+  #cardnews{
+    padding-top: calc(var(--headerH, 72px) + 40px) !important; /* 필요하면 30~60px로 조절 */
   }
-  .header{
-    z-index: 5002 !important;       /* 헤더는 최상단(메뉴 위 영역만) */
+
+  /* 제목을 더 작고 낮게 */
+  #cardnews .web-title{
+    font-size: clamp(24px, 7.4vw, 32px) !important; /* 기존 48px → 모바일 축소 */
+    line-height: 1.15 !important;
+             /* 살짝 더 내려오게 */
+    letter-spacing: .005em !important;
   }
 }
-
-.hamburger{ display: none !important; }
-@media (max-width:800px){
-  .hamburger{ display: grid !important; }
-}
-
-/* ==== 햄버거 막대 간격 줄이기 ==== */
-.hamburger span,
-.hamburger::before,
-.hamburger::after{
-  content:"";
-  display:block;
-  width:24px;          /* 막대 길이 */
-  height:3px;          /* 두께 */
-  background:#222;
-  border-radius:2px;
-  transition: transform .18s ease, opacity .18s ease;
-  position:relative;
-}
-
-/* 기존 translateY 간격: -7px / +7px → 살짝 좁힘 */
-.hamburger::before{ transform: translateY(-2px); }
-.hamburger::after{  transform: translateY( 2px); }
-
-/* 열렸을 때(X모양) 변환은 동일하게 유지 */
-body.nav-open .hamburger span{ opacity:0; }
-body.nav-open .hamburger::before{ transform: rotate(45deg); top:-0px; }
-body.nav-open .hamburger::after{  transform: rotate(-45deg); top:-6px; }
-
-/* ==== Hooljeok(앱 디자인1) 간격 조정 ==== */
-
-
-
-
-/* ==== 425px 이하 모바일 전용 SNS Card 조정 ==== */
+/* ===== ≤425px: Web Poster 섹션 통째로 축소 ===== */
 @media (max-width: 425px) {
 
-  /* 타이틀 글자 크기 줄이기 + 아래로 조금 내리기 */
-  .sns-title, .snsCard .app-title {
-    font-size: 22px;       /* 원래 28~32px쯤 → 모바일은 작게 */
-    margin-top: 500px;      /* 화면 상단에서 충분히 띄움 */
-    margin-bottom: 18px;   /* 카드와 간격 */
-    text-align: center;    /* 중앙정렬 유지 */
+  /* 헤더랑 겹치지 않게 위 여백 + 제목 작게 */
+  #posters{
+    padding-top: calc(var(--headerH, 72px) + 24px) !important;
+  }
+  #posters .web-title{
+    font-size: clamp(22px, 7vw, 30px) !important;
+    line-height: 1.2 !important;
+    margin: 12px auto 18px !important;
   }
 
-  /* 카드 위치 조금 아래로 */
-  .snsCard .cardNewsSwiper {
-    margin-top: 10px;      /* 타이틀과 살짝 간격 */
-    margin-bottom: 30px;   /* 밑에 여백 */
+  /* 컨테이너 폭은 뷰포트 기준으로 */
+  #posters .mySwiper{
+    width: 92vw !important;
+    margin: 8px auto 0 !important;   /* 기존 -5% 제거 */
+    overflow: visible !important;
   }
 
-  /* 카드 안쪽 글자도 줄이기 */
-  .snsCard .cardNewsSwiper .swiper-slide {
-    font-size: 14px;       /* 원래 16px → 줄임 */
+  /* 슬라이드가 550px로 고정되지 않도록 재정의 */
+  #posters .swiper-slide{
+    width: 88vw !important;          /* ← 실제 축소 포인트 */
+    height: auto !important;
+    aspect-ratio: auto !important;   /* 정사각 강제 해제 */
+    border-radius: 14px !important;
   }
 
-  /* 카드 이미지가 너무 커서 잘리면 높이 조절 */
-  .snsCard .cardNewsSwiper img {
-    max-height: 280px;  
-    object-fit: contain;  
+  /* 이미지 비율 그대로 줄어들게 */
+  #posters .swiper-slide img{
+    width: 100% !important;
+    height: auto !important;
+    object-fit: contain !important;  /* 잘림 없이 전체 표시 */
+    display: block !important;
+  }
+
+  /* 플로팅 버튼이 가리면 함께 축소 */
+  .contact-fab{
+    transform: scale(.82) !important;
+    right: 12px !important;
+    bottom: 12px !important;
+    animation: none !important;
   }
 }
+/* ===== Contact 섹션 375px 최적화 ===== */
+@media (max-width: 425px) {
+  /* 섹션/컨테이너: 좌우 여백 확보 + 1열 정리 */
+  .contact-section{
+    min-height: auto !important;
+    padding: 24px 16px !important;
+  }
+  .contact-container{
+    width: 94vw !important;
+    max-width: none !important;
+    flex-direction: column !important;   /* ← 1열 */
+    align-items: stretch !important;
+    gap: 18px !important;
+  }
 
-/* ==== 모바일(425px 이하) Hooljeok 섹션 간격 확실히 벌리기 ==== */
+  /* 왼쪽 폼: 과한 마진 제거 + 타이포 축소 */
+  .contact-form{
+    max-width: none !important;
+    margin: 0 !important;                /* ← 기존 margin-left:-20% 제거 */
+  }
+  .contact-form h2{
+    font-size: clamp(26px, 8.6vw, 34px) !important;
+    line-height: 1.1 !important;
+    margin: 4px 0 10px !important;
+    white-space: nowrap !important;      /* 'Co/nt/act' 줄쪼개짐 방지 */
+    word-break: normal !important;
+    letter-spacing: .01em !important;
+  }
+  .contact-form label{
+    font-size: clamp(13px, 3.6vw, 16px) !important;
+    margin: 8px 0 4px !important;
+  }
+  .contact-form input{
+    width: 100% !important;
+    font-size: clamp(14px, 4vw, 18px) !important;
+    padding: 8px 0 !important;
+    margin-bottom: 14px !important;
+  }
+  .contact-form .send-btn{
+    font-size: 16px !important;
+    padding: 8px 18px !important;
+    border-radius: 999px !important;
+  }
+
+  /* 오른쪽 정보: 과한 마진 제거 + 타이포 축소 */
+  .contact-info{
+    max-width: none !important;
+    margin: 0 !important;                /* ← margin-top:30%, margin-left:-126% 무효화 */
+    padding-top: 6px !important;
+  }
+  .contact-info h2{
+    font-size: clamp(20px, 7vw, 28px) !important;
+    margin: 10px 0 8px !important;
+  }
+  .contact-info p{
+    font-size: clamp(12px, 3.5vw, 16px) !important;
+    line-height: 1.55 !important;
+    margin: 6px 0 !important;
+  }
+
+  /* 플로팅 Contact 버튼이 가리면 축소/이동 */
+  .contact-fab{
+    transform: scale(.8) !important;
+    right: 10px !important;
+    bottom: 10px !important;
+    animation: none !important;
+  }
+}
+/* ==== 겹침 완전 차단 패치 (전역) ==== */
+
+/* 1) 포스터 섹션의 음수 마진/넘침 제거 */
+#posters .mySwiper{
+  margin-top: 0 !important;
+  margin-bottom: 0 !important;
+  overflow: hidden !important;     /* 안의 슬라이드가 아래로 새는 것 차단 */
+}
+#posters{
+  position: relative !important;
+  overflow: hidden !important;     /* 섹션 경계 밖으로는 절대 안 나오게 */
+  z-index: 1 !important;           /* 아래쪽 레이어로 보내기 */
+}
+
+/* 2) Contact 섹션을 항상 위 레이어에 두고, 아래가 비치지 않게 */
+.contact-section{
+  position: relative !important;
+  isolation: isolate !important;   /* 자체 스택 생성(중요) */
+  z-index: 5 !important;           /* posters 위로 */
+  overflow: hidden !important;     /* 내부에 다른 게 튀어나와도 차단 */
+  background-color: rgba(255,255,255,0.001); /* 배경 투명해도 페인트층 생성 */
+}
+
+/* 3) 모바일에서 여백/크기 재조정(375~425px) */
 @media (max-width: 425px){
-  /* 섹션 전체 상단 여백 조금 */
-  #app.app.app--one { padding-top: 16px !important; }
-
-  /* 타이틀(Hooljeok) 글씨 조금 줄이고 아래 간격 크게 */
-  #app.app.app--one .app3 .app-title{
-    font-size: 28px !important;
-    line-height: 1.2 !important;
-    margin: 28px 0 16px !important;   /* ↓ 이 값 키우면 더 벌어짐 */
-    text-align: left !important;
-    margin-inline: clamp(16px,4vw,24px) auto !important;
+  /* 포스터 컨테이너 폭/여백 정리 */
+  #posters{ padding-top: 24px !important; }
+  #posters .mySwiper{
+    width: 92vw !important;
+    margin: 0 auto !important;
+  }
+  #posters .swiper-slide{
+    width: 88vw !important;
+    height: auto !important;
+    aspect-ratio: auto !important;
+    border-radius: 14px !important;
+  }
+  #posters .swiper-slide img{
+    width: 100% !important;
+    height: auto !important;
+    object-fit: contain !important;
+    display: block !important;
   }
 
-  /* '국내 여행자들을 위한 리뷰앱 + 프로세스' 줄 */
-  #app.app.app--one .app3 .app--one-p{
-    margin: 8px 0 18px !important;    /* ← 여기 더 키우면 버튼~카드 사이 벌어짐 */
-    margin-left: clamp(16px,4vw,24px) !important;
-    margin-right: auto !important;
-    font-size: 15px !important;
-    line-height: 1.55 !important;
-    padding: 0 !important;            /* 이전에 들어간 padding-bottom:50% 무효화 */
-  }
-  #app.app.app--one .app3 .app--one-p a{
-    margin-left: 8px !important;      /* ‘프로세스’ 버튼 살짝 띄움 */
-  }
-
-  /* 설명 카드(말풍선) 위치 더 아래로 */
-  #app.app.app--one .app-card{
-    width: min(520px, 85vw) !important;
-    margin: 20px auto 0 !important;   /* ↑ 이 값으로 더 내릴 수 있음 */
-    padding: clamp(14px, 3.5vw, 20px) !important;
+  /* Contact 상단이 헤더와 겹치면 여백 늘리기 */
+  .contact-section{
+    padding: 24px 16px 32px !important;
   }
 }
-
-/* ====== 425px 이하 - SNS Card 타이틀/카드 간격 & 크기 ====== */
-@media (max-width:425px){
-  /* 타이틀(SNS Card) 글자 줄이고 아래로 내리기 */
-  #cardnews .web-title{
-    font-size: 22px !important;
-    line-height: 1.2 !important;
-    margin: 20px 0 14px !important;  /* ↑ 타이틀 위, ↓ 타이틀 아래 */
-    text-align: center !important;
-  }
-  /* 카드 컨테이너를 더 아래로 */
-  #cardnews .cardNewsSwiper{
-    width: min(92vw, 420px) !important;
-    margin: 10px auto 28px !important;
-    overflow: hidden !important;
-  }
-  /* 카드 자체 폭 (기존 규칙들이 많아서 !important로 고정) */
-  #cardnews .cardNewsSwiper .swiper-slide{
-    width: clamp(260px, 86vw, 380px) !important;
-  }
-}
-
-/* ====== 425px 이하 - Hooljeok 섹션 간격 ====== */
-@media (max-width:425px){
-  /* 섹션 상단 살짝 띄우기 */
-  #app.app.app--one{ padding-top: 16px !important; }
-
-  /* Hooljeok 타이틀 */
-  #app.app.app--one .app3 .app-title{
-    font-size: 28px !important;
-    margin: 24px 0 14px !important;   /* 마지막 값 늘리면 더 내려감 */
-    text-align: left !important;
-    margin-inline: clamp(16px,4vw,24px) auto !important;
-  }
-
-  /* ‘국내 여행자들을 위한 리뷰앱 + 프로세스’ 줄 */
-  #app.app.app--one .app3 .app--one-p{
-    margin: 8px 0 18px !important;    /* ← 이 값 키우면 버튼~카드 더 벌어짐 */
-    margin-left: clamp(16px,4vw,24px) !important;
-    margin-right: auto !important;
-    font-size: 15px !important;
-    line-height: 1.55 !important;
-    padding: 0 !important;            /* 이전에 들어간 padding-x% 무효화 */
-  }
-  #app.app.app--one .app3 .app--one-p a{
-    margin-left: 8px !important;      /* ‘프로세스’ 버튼과 텍스트 사이 */
-  }
-
-  /* 설명 카드(말풍선) 더 아래로 */
-  #app.app.app--one .app-card{
-    width: min(520px, 85vw) !important;
-    margin: 22px auto 0 !important;   /* 이 값 더 키우면 카드가 더 내려감 */
-    padding: clamp(14px, 3.5vw, 20px) !important;
-  }
-}
-
 
