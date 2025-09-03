@@ -378,3 +378,34 @@ addEventListener("load", () => {
   btn.addEventListener('click', endIntroAndGoStart, { once:true });
 })();
 
+  // 노션 링크만 바꿔주세요
+  const NOTION_URL = 'https://www.notion.so/YUN-s-_-PORTFOLIO-260dd4bebb5b80f19c55f36b54e19900?source=copy_link'; // ← 여기에 너의 노션 URL
+
+  (function addNotionFab(){
+    if (document.querySelector('.notion-fab')) return;
+    const a = document.createElement('a');
+    a.className = 'notion-fab';
+    a.href = NOTION_URL;
+    a.target = '_blank';
+    a.rel = 'noopener noreferrer';
+    a.setAttribute('aria-label', '노션 포트폴리오 바로가기 (새 창)');
+    a.innerHTML = '<span class="dot" aria-hidden="true"></span><span class="label">Notion</span>';
+    document.body.appendChild(a);
+  })();
+  // 인트로 섹션 보이면 버튼 숨기기
+  (function hideFabOnIntro(){
+    const fab = document.querySelector('.notion-fab');
+    const intro = document.querySelector('#intro') || document.querySelector('.hero');
+    if (!fab || !intro) return;
+
+    const io = new IntersectionObserver(([e])=>{
+      // 인트로가 화면에 충분히 보이면 숨김(60% 이상)
+      if (e.isIntersecting && e.intersectionRatio > 0.6){
+        fab.classList.add('is-hidden');
+      } else {
+        fab.classList.remove('is-hidden');
+      }
+    }, { threshold: [0, .6, 1] });
+
+    io.observe(intro);
+  })();
